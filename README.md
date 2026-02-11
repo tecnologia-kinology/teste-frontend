@@ -1,70 +1,47 @@
-# Getting Started with Create React App
+# 🚀 Frontend Challenge: React.js CRUD
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Bem-vindo(a) ao desafio técnico para a vaga de Desenvolvedor(a) Frontend! Este teste tem como objetivo avaliar suas habilidades com React.js, consumo de APIs RESTful e organização de código.
 
-## Available Scripts
+## 📋 O Desafio
 
-In the project directory, you can run:
+Sua missão é construir uma aplicação React que gerencie uma lista de dados consumidos de uma API externa. A aplicação deve ser um CRUD (Create, Read, Update, Delete) funcional.
 
-### `npm start`
+### Requisitos Obrigatórios
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+* **Listagem de Itens:** Uma página inicial que busque e exiba uma lista de itens da API.
+* **Página de Detalhes:** Ao selecionar um item na lista, o usuário deve ser direcionado para uma rota específica (ex: `/item/:id`) que exiba as informações detalhadas daquele registro.
+* **Criação (Create):** Um formulário para adicionar novos itens à lista.
+* **Edição (Update):** Funcionalidade para editar as informações de um item existente.
+* **Exclusão (Delete):** Botão ou ação para remover um item da listagem.
+* **Comunicação HTTP:** Utilizar `fetch` ou `axios` para interagir com a API.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🌐 Sugestões de APIs para o Teste
 
-### `npm test`
+Como o foco é o frontend, você pode utilizar qualquer API pública que suporte operações REST. Abaixo, listamos algumas opções gratuitas que simulam um CRUD:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| API | Descrição | Link |
+| :--- | :--- | :--- |
+| **JSONPlaceholder** | Posts, Comentários e Usuários | [Acessar](https://jsonplaceholder.typicode.com/) |
+| **ReqRes** | Gerenciamento de usuários e login | [Acessar](https://reqres.in/) |
+| **Fake Store API** | Produtos de e-commerce e categorias | [Acessar](https://fakestoreapi.com/) |
+| **MockAPI** | Permite criar sua própria estrutura CRUD personalizada | [Acessar](https://mockapi.io/) |
 
-### `npm run build`
+> **Nota:** APIs como JSONPlaceholder não salvam os dados permanentemente no servidor. O sucesso das operações de POST, PUT e DELETE é simulado pela API. Certifique-se de refletir essas mudanças na interface do usuário (estado local).
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🛠️ Critérios de Avaliação
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* **Organização:** Estrutura de pastas, separação de componentes e responsabilidades.
+* **Gerenciamento de Estado:** Uso eficiente de Hooks (`useState`, `useEffect`) ou Context API.
+* **Roteamento:** Implementação correta de rotas (ex: `react-router-dom`).
+* **UX/UI:** Tratamento de estados de carregamento (*loading*) e mensagens de erro.
+* **Boas Práticas:** Código limpo, legível e consistente.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📦 Entrega
 
-### `npm run eject`
+1.  Crie um repositório público no seu GitHub.
+2.  Desenvolva o projeto na branch `main`.
+3.  Atualize este `README.md` com as instruções de como instalar as dependências e rodar o projeto localmente.
+4.  Envie o link do repositório para o recrutador responsável.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+*Boa sorte! Estamos ansiosos para ver sua solução.* 🚀
